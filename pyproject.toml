@@ -22,7 +22,7 @@ classifiers = [
 ]
 dependencies = [
     "anytree>=2.13",
-    "build123d>=0.13,<0.14",
+    "build123d>=0.13,<0.16",
     "gmsh>=4.13",
     "lazy-loader>=0.4",
     "loguru>=0.7.3",
